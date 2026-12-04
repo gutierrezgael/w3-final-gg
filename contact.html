@@ -2,12 +2,79 @@
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="./src/assets/images/Icon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>w3-final-gg</title>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+
+<div class="navbar bg-base-100 shadow-sm">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a>Item 1</a></li>
+        <li>
+          <a>Parent</a>
+          <ul class="p-2">
+            <li><a>Submenu 1</a></li>
+            <li><a>Submenu 2</a></li>
+          </ul>
+        </li>
+        <li><a>Item 3</a></li>
+      </ul>
+    </div>
+    <img class="w-60" src="./src/assets/images/pendulum_logo-12x 1.svg"></img>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a>Item 1</a></li>
+      <li>
+        <details>
+          <summary>Parent</summary>
+          <ul class="p-2 bg-base-100 w-40 z-1">
+            <li><a>Submenu 1</a></li>
+            <li><a>Submenu 2</a></li>
+          </ul>
+        </details>
+      </li>
+      <li><a>Item 3</a></li>
+    </ul>
+  </div>
+  <div class="navbar-end">
+<input type="checkbox" value="synthwave" class="toggle theme-controller" />
+<button class="btn m-2">SON</button>
+  </div>
+</div>
+
+<main>
+
+
+
+
+</main>
+
+
+<footer class="flex flex-col sm:flex-row items-center gap-4 bg-base-200 p-10">
+  <img class="w-30" src="./src/assets/images/Icon.svg" alt="">
+  <aside>
+    <p>
+      Projet étudiant réalisé par Gaël Gutierrez.
+      <br>
+      Techniques d'intégration multimédia, Collège Montmorency.
+      <br>
+      Non affilié aux titulaires des droits.
+    </p>
+  </aside>
+</footer>
+
+<script type="module" src="/src/main.js"></script>
+
   </body>
+</html>
+
 </html>
