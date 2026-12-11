@@ -1,3 +1,7 @@
 @import "tailwindcss";
 @plugin "daisyui";
+@import '@fontsource-variable/pixelify-sans';
 
+@theme {
+  --font-sans: "Pixelify Sans Variable", serif;
+}
