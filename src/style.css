@@ -1,6 +1,11 @@
-@import "tailwindcss";
-@plugin "daisyui";
+
 @import '@fontsource-variable/pixelify-sans';
+@import "tailwindcss";
+@import "lucide-static/font/lucide.css";
+
+@plugin "daisyui" {
+  themes: bumblebee --default, luxury --prefersdark;
+}
 
 @theme {
   --font-sans: "Pixelify Sans Variable", serif;
