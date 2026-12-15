@@ -36,8 +36,12 @@
         <li><a href="./contact.html">Contact</a></li>
       </ul>
     </div>
-    <div class="navbar-end">
+  <div class="navbar-end gap-5">
       <input id="theme" type="checkbox" value="luxury" class="toggle theme-controller" />
+
+        <audio id="sonCloche" src="./src/assets/audio/cloche_shoot.ogg"></audio>
+      
+
 
       <button class="btn" id="btn-lecture">
         <span id="play" class="icon-play"></span>
@@ -68,8 +72,6 @@
         <span>Message</span>
         <textarea name="message" placeholder="Message" class=" h-60 textarea w-full" required></textarea>
       </label>
-
-      <button type="submit" class="btn btn-primary w-xs">Envoyer</button>
 
       <div id="retour-envoi" role="alert"></div>
     </form>

@@ -1,6 +1,7 @@
 import './style.css'
 import "./contact.js"
 
+// Bouton de lecture pour la musique.
 const musique = document.querySelector("#musique")
 
 const btnLecture = document.querySelector("#btn-lecture")
@@ -23,7 +24,9 @@ else {
 
 }
 
+//Mémoire pour le thème et gestion du son de Cloche
 const interrupteur = document.querySelector("#theme")
+const sonCloche = document.querySelector("#sonCloche")
 
 if (localStorage.getItem('theme') === 'luxury') {
   interrupteur.checked = true
@@ -32,7 +35,14 @@ if (localStorage.getItem('theme') === 'luxury') {
 interrupteur.addEventListener("change", () => {
   if (interrupteur.checked) {
     localStorage.setItem('theme', 'luxury')
+        sonCloche.currentTime = 0; 
+        sonCloche.play();
+    sonClocheOn.volume = 0.4;
   } else {
     localStorage.setItem('theme', 'bumblebee')
+        sonCloche.currentTime = 0; 
+        sonCloche.play();
+    sonClocheOff.volume = 0.4;
   }
 })
+
