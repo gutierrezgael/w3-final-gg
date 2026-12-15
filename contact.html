@@ -49,7 +49,10 @@
   </header>
 
   <main class="flex flex-col items-center p-40">
-    <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl border border-base-900 p-6">
+
+      <h1 class=" mb-5 text-5xl font-bold">Contact</h1>
+
+    <form id="formulaire-contact" class="flex content-center flex-col gap-4 w-full max-w-xl h-150  border border-base-900 p-6">
 
       <label class="floating-label">
         <span>Courriel</span>
@@ -63,10 +66,10 @@
 
       <label class="floating-label">
         <span>Message</span>
-        <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
+        <textarea name="message" placeholder="Message" class=" h-60 textarea w-full" required></textarea>
       </label>
 
-      <button type="submit" class="btn btn-primary">Envoyer</button>
+      <button type="submit" class="btn btn-primary w-xs">Envoyer</button>
 
       <div id="retour-envoi" role="alert"></div>
     </form>
