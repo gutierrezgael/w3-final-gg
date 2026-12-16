@@ -21,7 +21,6 @@ function clickPlay() {
   } else {
     musique.pause();
     iconPlay.setAttribute("class", "icon-play");
-    musique.pause();
   }
 }
 
