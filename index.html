@@ -18,17 +18,17 @@
       <ul
         tabindex="-1"
         class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-<li>  <a href="./index.html"> Accueil</a></li> 
+<li><a href="./index.html" class="menu-active">Accueil</a></li>
             <li><a href="./jeu.html">Le jeu</a></li>
             <li><a href="./contact.html">Contact</a></li>
           </ul>
       </ul>
     </div>
-    <img class="w-60" src="./src/assets/images/pendulum_logo-12x 1.svg"></img>
+    <img class="w-60" src="./src/assets/images/pendulum_logo.svg"></img>
   </div>
   <div class="navbar-center hidden lg:flex">
     <ul class="menu menu-horizontal px-1">
-<li><a href="./index.html">Accueil</a></li>
+<li><a class="menu-active" href="./index.html">Accueil</a></li>
             <li><a href="./jeu.html">Le jeu</a></li>
             <li><a href="./contact.html">Contact</a></li>
           </ul>
@@ -48,49 +48,43 @@
 </header>
 
 <main>
-<div
-  class="hero min-h-screen"
-  style="background-image: url(./src/assets/images/hero.png);"
->
-  <div class="hero-overlay"></div>
-  <div class="hero-content text-neutral-content text-center">
-    <div class="max-w-md">
-      <h1 class="mb-5 text-5xl font-bold">Pendulum: Un petit roguelite amusant!</h1>
-      <p class="mb-5 text-lg">
-        La descente de Cloche dans la tour horloge, récemment envahis par des Parasites.
-      </p>
-      <a href="https://gutierrezgael.itch.io/pendulum" target="_blank" class="text-lg btn btn-primary"> <span class="icon-play"></span> Allons-y!</a>
+  <div class="hero min-h-screen" style="background-image: url(./src/assets/images/hero.png);">
+    <div class="hero-overlay opacity-60"></div>
+    <div class="hero-content justify-self-start text-neutral-content text-center lg:text-left lg:pl-24">
+      <div class="max-w-md">
+        <img class="mb-4" src="./src/assets/images/pendulum_logo.svg"></img>
+        <p class="mb-2 text-2xl">Un petit roguelite amusant!</p>
+        <p class="mb-6 text-lg">La descente de Cloche dans la tour horloge, récemment envahie par des Parasites.</p>
+        <a href="https://gutierrezgael.itch.io/pendulum" target="_blank" class="btn btn-primary btn-lg">
+          <span class="icon-play"></span> Allons-y!
+        </a>
+      </div>
     </div>
   </div>
-</div>
 
-<div class="flex justify-center  ">
-<div class=" items-center justify-center text-cenbt stats stats-vertical lg:stats-horizontal shadow">
-  <div class="stat">
-    <p class="icon-calendar"></p>
-    <div class="stat-title text-lg">Date de sortie </div>
-    <div class="stat-value">10 Décembre 2026</div>
-  </div>
+  <section class="flex flex-col items-center gap-8 px-4 py-16">
+    <h2 class="text-4xl font-bold">Lancement</h2>
 
-  <div class="stat">
-       <div class="flex flex-row gap-2"> <p class="icon-laptop "></p>         <p class="icon-globe"></p> </div>
-
+    <div class="stats stats-vertical lg:stats-horizontal shadow text-center">
+      <div class="stat">
+        <p class="icon-calendar"></p>
+        <div class="stat-title text-lg">Date de sortie</div>
+        <div class="stat-value text-3xl">10 décembre 2026</div>
+      </div>
+      <div class="stat">
+        <p><span class="icon-laptop"></span> <span class="icon-globe"></span></p>
         <div class="stat-title text-lg">Plateformes</div>
-    <div class="stat-value">Web et Windows</div>
-  </div></div>
-</div>
+        <div class="stat-value text-3xl">Web et Windows</div>
+      </div>
+    </div>
 
-<div class="flex justify-center p-5 ">
+    <iframe class="max-w-full" frameborder="0" src="https://itch.io/embed/5398750?linkback=true&amp;border_width=5&amp;bg_color=5f562e&amp;fg_color=ffffff&amp;link_color=a24deb&amp;border_color=483168" width="560" height="175"><a href="https://gutierrezgael.itch.io/pendulum">Pendulum by gutierrezgael</a></iframe>
+  </section>
 
-<div class="flex flex-col items-center ">
-  <iframe class=" gap-10" frameborder="0" src="https://itch.io/embed/5398750?linkback=true&amp;border_width=5&amp;bg_color=5f562e&amp;fg_color=ffffff&amp;link_color=a24deb&amp;border_color=483168" width="560" height="175"><a href="https://gutierrezgael.itch.io/pendulum">Pendulum by gutierrezgael</a></iframe>
-
-  <video src="./src/assets/videos/pendulum.webm" poster="./src/assets/images/hero.png"  class="w-md m-10" controls></video>
-<h1>Une petite partie de Pendulum!</h1>
-
-</div>
-</div>
-
+  <section class="flex flex-col items-center gap-8 bg-base-200 px-4 py-16">
+    <h2 class="text-4xl font-bold">Une petite partie de Pendulum</h2>
+    <video src="./src/assets/videos/pendulum.webm" poster="./src/assets/images/hero.png" class="w-full max-w-3xl rounded-box shadow-lg" controls></video>
+  </section>
 </main>
 
 

@@ -20,16 +20,16 @@
         class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
 <li><a href="./index.html">Accueil</a></li>
             <li><a href="./jeu.html">Le jeu</a></li>
-            <li><a href="./contact.html">Contact</a></li>
+            <li><a class="menu-active" href="./contact.html">Contact</a></li>
           </ul>
       </ul>
     </div>
-    <img class="w-60" src="./src/assets/images/pendulum_logo-12x 1.svg"></img>
+    <img class="w-60" src="./src/assets/images/pendulum_logo.svg"></img>
   </div>
   <div class="navbar-center hidden lg:flex">
     <ul class="menu menu-horizontal px-1">
 <li><a href="./index.html">Accueil</a></li>
-            <li><a href="./jeu.html">Le jeu</a></li>
+            <li><a class="menu-active" href="./jeu.html">Le jeu</a></li>
             <li><a href="./contact.html">Contact</a></li>
           </ul>
   </div>
@@ -47,6 +47,59 @@
   </div>
 </header>
 </div>
+
+<main>
+  <section class="flex flex-col items-center gap-4 px-4 py-16 text-center">
+    <h1 class="text-5xl font-bold">Le jeu</h1>
+    <p class="max-w-2xl text-lg">
+      Cloche descend dans la tour horloge, récemment envahie par des Parasites.
+      (Ajoute ici une ou deux phrases sur l'univers et le but du jeu.)
+    </p>
+  </section>
+
+  <section class="flex flex-col items-center gap-8 bg-base-200 px-4 py-16">
+    <h2 class="text-4xl font-bold">Le parcours</h2>
+
+    <div class="flex flex-wrap justify-center gap-6">
+      <div class="card bg-base-100 w-full max-w-96 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">1. Nom de la zone</h3>
+          <p>Décris ce que le joueur fait et rencontre ici.</p>
+        </div>
+        <figure>
+          <img src="./src/assets/images/zone1.webp" alt="Capture de la zone 1" loading="lazy" />
+        </figure>
+      </div>
+
+      <div class="card bg-base-100 w-full max-w-96 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">2. Nom de la zone</h3>
+          <p>Décris ce qui change dans cette zone.</p>
+        </div>
+        <figure>
+          <img src="./src/assets/images/zone2.webp" alt="Capture de la zone 2" loading="lazy" />
+        </figure>
+      </div>
+
+      <div class="card bg-base-100 w-full max-w-96 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">3. Nom de la zone</h3>
+          <p>Décris la fin du parcours ou le boss.</p>
+        </div>
+        <figure>
+          <img src="./src/assets/images/zone3.webp" alt="Capture de la zone 3" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="flex flex-col items-center gap-6 px-4 py-16">
+    <h2 class="text-4xl font-bold">Les contrôles</h2>
+    <p><kbd class="kbd">W</kbd> <kbd class="kbd">A</kbd> <kbd class="kbd">S</kbd> <kbd class="kbd">D</kbd> : se déplacer</p>
+    <p><kbd class="kbd">Espace</kbd> : action</p>
+  </section>
+</main>
+
 
 
 <footer class="flex flex-col sm:flex-row items-center gap-4 bg-base-200 p-10">

@@ -37,12 +37,12 @@ interrupteur.addEventListener("change", () => {
     localStorage.setItem('theme', 'luxury')
         sonCloche.currentTime = 0; 
         sonCloche.play();
-    sonClocheOn.volume = 0.4;
+    sonCloche.volume = 0.4;
   } else {
     localStorage.setItem('theme', 'bumblebee')
         sonCloche.currentTime = 0; 
         sonCloche.play();
-    sonClocheOff.volume = 0.4;
+    sonCloche.volume = 0.4;
   }
 })
 

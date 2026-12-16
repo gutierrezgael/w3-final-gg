@@ -4,7 +4,7 @@
 @import "lucide-static/font/lucide.css";
 
 @plugin "daisyui" {
-  themes: bumblebee --default, luxury --prefersdark;
+  themes: bumblebee --default, luxury;
 }
 
 @theme {
