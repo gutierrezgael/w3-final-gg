@@ -39,7 +39,7 @@ interrupteur.addEventListener("change", () => {
         sonCloche.play();
     sonCloche.volume = 0.4;
   } else {
-    localStorage.setItem('theme', 'bumblebee')
+    localStorage.setItem('theme', 'retro')
         sonCloche.currentTime = 0; 
         sonCloche.play();
     sonCloche.volume = 0.4;
