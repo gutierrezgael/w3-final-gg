@@ -1,10 +1,11 @@
-
-@import '@fontsource-variable/pixelify-sans';
+@import "@fontsource-variable/pixelify-sans";
 @import "tailwindcss";
 @import "lucide-static/font/lucide.css";
 
 @plugin "daisyui" {
-  themes: retro --default, luxury;
+  themes:
+    retro --default,
+    luxury;
 }
 
 @theme {
