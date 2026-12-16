@@ -65,13 +65,13 @@
   <section class="flex flex-col items-center gap-8 px-4 py-16">
     <h2 class="text-4xl font-bold">Lancement</h2>
 
-    <div class="stats stats-vertical lg:stats-horizontal shadow text-center">
-      <div class="stat">
+    <div class="stats stats-vertical lg:stats-horizontal overflow-hidden shadow text-center">
+      <div id="stat_1" class="stat">
         <p class="icon-calendar"></p>
         <div class="stat-title text-lg">Date de sortie</div>
         <div class="stat-value text-3xl">10 décembre 2026</div>
       </div>
-      <div class="stat">
+      <div id="stat_2" class="stat">
         <p><span class="icon-laptop"></span> <span class="icon-globe"></span></p>
         <div class="stat-title text-lg">Plateformes</div>
         <div class="stat-value text-3xl">Web et Windows</div>
@@ -89,7 +89,7 @@
 
 
 <footer class="flex flex-col sm:flex-row items-center gap-4 bg-base-200 p-10">
-  <img class="w-30" src="./src/assets/images/Icon.svg" alt="">
+  <img id="cloche" class="w-30 cursor-pointer" src="./src/assets/images/Icon.svg" alt="">
   <aside>
     <p>
       Projet étudiant réalisé par Gaël Gutierrez.

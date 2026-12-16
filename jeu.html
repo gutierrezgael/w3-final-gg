@@ -63,35 +63,31 @@
     <h2 class="text-4xl font-bold">Le parcours</h2>
     <p class="max-w-2xl text-center">À chaque étage : combattre dans les salles, trouver des objets spéciaux et permanents, vaincre le miniboss de la dernière salle, puis descendre.</p>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
-      <div class="card bg-base-100 shadow-sm">
+    <div id="cartes" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+      <div id="etage3" class="card bg-base-100 shadow-sm">
         <div class="card-body">
           <h3 class="card-title">1. Troisième étage</h3>
-          <p>La descente commence.</p>
         </div>
         <figure><img src="./src/assets/images/etage3.webp" alt="Troisième étage de la tour" loading="lazy" /></figure>
       </div>
 
-      <div class="card bg-base-100 shadow-sm">
-        <div class="card-body">
+      <div id="etage2"  class="card bg-base-100 shadow-sm">
+        <div  class="card-body">
           <h3 class="card-title">2. Deuxième étage</h3>
-          <p>Cloche s'enfonce dans la tour.</p>
         </div>
         <figure><img src="./src/assets/images/etage2.webp" alt="Deuxième étage de la tour" loading="lazy" /></figure>
       </div>
 
-      <div class="card bg-base-100 shadow-sm">
-        <div class="card-body">
+      <div id="etage1"  class="card bg-base-100 shadow-sm">
+        <div  class="card-body">
           <h3 class="card-title">3. Premier étage</h3>
-          <p>Le dernier étage avant la reine.</p>
         </div>
         <figure><img  src="./src/assets/images/etage1.webp" alt="Premier étage de la tour" loading="lazy" /></figure>
       </div>
 
-      <div class="card bg-base-100 shadow-sm">
-        <div class="card-body">
-          <h3 class="card-title">4. Rez-de-chaussée</h3>
-          <p>Vaincre la Reine des Parasites, un boss très dur à deux phases.</p>
+      <div id="finalboss" class="card bg-base-100 shadow-sm">
+        <div   class="card-body">
+          <h3 class="card-title">4. Boss Final: La Reine des Parasites</h3>
         </div>
         <figure><img class="w-60" src="./src/assets/images/final_boss.webp" alt="La Reine des Parasites" loading="lazy" /></figure>
       </div>
@@ -100,15 +96,15 @@
 
   <section class="flex flex-col items-center gap-6 px-4 py-16 text-center">
     <h2 class="text-4xl font-bold">Les contrôles</h2>
-    <p><kbd class="kbd">W</kbd> <kbd class="kbd">A</kbd> <kbd class="kbd">S</kbd> <kbd class="kbd">D</kbd> ou <kbd class="kbd"> <span class="icon-move-up"></span>  </kbd> <kbd class="kbd"> <span class="icon-move-left"></span>  </kbd>  <kbd class="kbd"> <span class="icon-move-down"></span>  </kbd> <kbd class="kbd"> <span class="icon-move-right"></span>  </kbd>: déplacer Cloche</p>
-    <p><kbd class="kbd">Espace</kbd> : tirer</p>
-    <p><kbd class="kbd">Clic</kbd> (peut être maintenu) : utiliser l'objet tenu</p>
+    <p><kbd class="kbd">W</kbd> <kbd class="kbd">A</kbd> <kbd class="kbd">S</kbd> <kbd class="kbd">D</kbd> ou <kbd class="kbd"> <span class="icon-move-up"></span>  </kbd> <kbd class="kbd"> <span class="icon-move-left"></span>  </kbd>  <kbd class="kbd"> <span class="icon-move-down"></span>  </kbd> <kbd class="kbd"> <span class="icon-move-up"></span>  </kbd>: déplacer Cloche</p>
+    <p><kbd class="kbd">Espace</kbd> : utiliser l'objet tenu</p>
+    <p><kbd class="kbd">Clic</kbd> (peut être maintenu) : tirer</p>
   </section>
 </main>
 
 
 <footer class="flex flex-col sm:flex-row items-center gap-4 bg-base-200 p-10">
-  <img class="w-30" src="./src/assets/images/Icon.svg" alt="">
+  <img id="cloche" class="w-30 cursor-pointer" src="./src/assets/images/Icon.svg" alt="">
   <aside>
     <p>
       Projet étudiant réalisé par Gaël Gutierrez.
