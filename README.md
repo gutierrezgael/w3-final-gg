@@ -5,7 +5,10 @@ J'ai réalisé un site web pour présenter mon jeu: il comporte 3 pages différe
 ## IA
 J'ai utilisé Claude Sonnet 5.5 pour m'aider a résoudre un problème dans mon code lorsque j'était absolument bloqué.
 
-## Problème: Mon bouton pour changer de thème ne fonctionnait pas en darkmode lorsque j'ai intégré le code qui garde le thème sélectionné en mémoire. </br>
-### Fichiers concernés: main.js, style.css, index.html, jeu.html, contact.html </br>
-Requête:  Voici mon projet, je suis sensé faire un site web pour mon jeu vidéo. Aide moi, j'ai un problème avec mon bouton pour changer le thème: en darkmode il ne fonctionne plus. J'ai essayer plusieurs démarches mais rien ne fonctionne. Ne génère pas de code </br>
+## Problème: Mon bouton pour changer de thème ne fonctionnait pas en darkmode lorsque j'ai intégré le code qui garde le thème sélectionné en mémoire. 
+
+### Fichiers concernés: main.js, style.css, index.html, jeu.html, contact.html
+
+Requête:  Voici mon projet, je suis sensé faire un site web pour mon jeu vidéo. Aide moi, j'ai un problème avec mon bouton pour changer le thème: en darkmode il ne fonctionne plus. J'ai essayer plusieurs démarches mais rien ne fonctionne. Ne génère pas de code 
+
 Claude m'a fait remarqué que --prefersdark était le problème avec mon code CSS, je l'ai donc enlevé et mon bouton a recommencer à fonctionner comme il devait.
