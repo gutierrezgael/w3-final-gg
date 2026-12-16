@@ -1,5 +1,6 @@
 import "./style.css";
 import "./contact.js";
+import "./galerie.js"
 import { gsapAnimations } from "./gsap.js";
 
 gsapAnimations();
@@ -45,3 +46,6 @@ interrupteur.addEventListener("change", () => {
     sonCloche.volume = 0.4;
   }
 });
+
+
+
