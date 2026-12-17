@@ -2,6 +2,9 @@
 Mon projet final en intéractivité était Pendulum. Un microjeu roguelite, où le joueur incarne une petite cloche, nommée Cloche, qui doit descendre au rez-de-chaussée d’une tour horloge, tout en se combattant contre des parasites, afin de vaincre la reine des parasites.
 J'ai réalisé un site web pour présenter mon jeu: il comporte 3 pages différentes.
 
+## Page Github
+https://gutierrezgael.github.io/pendulum-web/
+
 ## IA
 J'ai utilisé Claude Sonnet 5.5 pour m'aider a résoudre des problèmes dans mon code lorsque j'était absolument bloqué.
 
